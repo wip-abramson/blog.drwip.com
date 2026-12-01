@@ -25,6 +25,13 @@ export const KINDS = /** @type {const} */ ({
 /** @typedef {keyof typeof KINDS} Collection */
 
 /**
+ * A question's `why` as paragraphs. A folded YAML block (`>-`) turns a blank
+ * line into a single newline, so any newline left in it is a paragraph break.
+ * @param {string} why
+ */
+export const whyParagraphs = (why) => why.trim().split(/\s*\n\s*/);
+
+/**
  * The markdown each entry publishes as. Titles become a heading so a thread or
  * fragment still reads as itself in a feed reader, which shows no frontmatter.
  */
@@ -49,7 +56,7 @@ export const contentMd = {
    * @param {{ question: string, why?: string }} question
    */
   questions: ({ question, why }) =>
-    why ? `${question.trim()}\n\n${why.trim()}` : question.trim(),
+    [question.trim(), ...(why ? whyParagraphs(why) : [])].join("\n\n"),
 };
 
 /** `"sha256:" + hex(SHA-256(content_md as UTF-8))` (spec §5.2). */

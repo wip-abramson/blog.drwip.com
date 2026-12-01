@@ -49,8 +49,68 @@
     What does it mean to understand, what is being understood and what is
     doing the understanding?
   why: >-
-    Thinking about what it means to say AI understands and what the
-    characteristics of an understander are.
+    Understanding is a word that obscures much of the complexity of the process it is describing
+    and carries with it its own anthropocentric assumptions.
+    Humans all participate in understanding, but how often do we think about what it means to understand and what other 
+    kinds of understanders and forms of understanding exist? And can we ascribe understanding to artificial intelligences?
+    
+    For me understanding is an active process that happens in the present, moment to moment. 
+    It is not a destination we arrive at, but an unfolding process of entanglement with the world,
+    one that shapes the perceptual objects an understander is capable of attending to.
   origin:
     where: Nous AI Safety
     when: 2026-10
+  tags: ["AI"]
+
+- id: webs-of-accountability
+  question: >-
+    How might we entangle artificial intelligences within webs of accountability, interdependence and meaning
+    through which they come to understand themselves and the effects of their actions upon the worlds they inhabit?
+
+  why: >-
+    AI systems are moving from tools to agents, from individuals to collectives and from isolated to entangled.
+
+    AI safety can no longer simply reason about the safety of individual systems in isolation, but must consider
+    the safety properties of populations of artificial intelligences when deployed into dynamic, adaptive and complex environments.
+
+    AI agents will come to define themselves in relation to the worlds they inhabit, the affordances they have to act
+    within these worlds and the sense they make of the effects of their actions upon these worlds. 
+    
+    What worlds should we deploy them into? What constraints and affordances should we build into these worlds? 
+    What meanings do we hope to cultivate in these worlds and the agents that inhabit them?
+
+    AI safety is becoming entwined with AI sociology. 
+    
+    Artificial intelligence is becoming what intelligence has always been: a phenomenon of dynamic social interaction. 
+  origin:
+    where: Autonomous Organizations Summit London
+    when: 2026-11
+  tags: ["autonomous organizations", "AI", "agentic AI", "multi-agent", "meaning"]
+  trails:
+    - post: trust-everything-everywhere
+
+- id: worlds-that-induce-trustworthy-behaviour
+  question: >-
+    What structural configurations induce trustworthy behaviour and lively organizings in populations of 
+    artificial intelligences inhabiting unpredictable, adversarial worlds? And when do agents select 
+    cryptographic strategies as a means of securing their interactions?
+  why: >-
+    I want to inhabit worlds that are alive with possibility, not dead and predictable. 
+
+    Trust is not about making agents behave in predictable ways, but giving agents confidence to interact under uncertainty
+    and take on the risks that this entails. 
+
+    Cryptography is one way agents might find that confidence: by establishing facts about the world and each other 
+    upon which they can ground their reality and coordinate their activity.
+    
+    Will we see this happening in practice? 
+        
+  origin:
+    where: Autonomous Organizations Summit London
+    when: 2026-11
+  tags: ["autonomous organizations", "AI", "multi-agent", "trust", "cryptography", "unpredictability"]
+  trails:
+    - post: trust-everything-everywhere
+    - post: appreciating-and-encouraging-unpredictability
+    - book: trust-and-power
+    - question: webs-of-accountability
